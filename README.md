@@ -45,8 +45,8 @@ The original dataset is not included in this repository. Please obtain it from P
 
 ### Stage 1 — Exploratory Data Analysis
 - [x] Dataset acquisition and setup
-- [ ] Explore PPG, ECG and respiration signals
-- [ ] Analyse physiological measurements
+- [x] Explore PPG, ECG and respiration signals
+- [x] Analyse physiological measurements
 
 ### Stage 2 — Digital Signal Processing
 - [ ] PPG noise investigation
